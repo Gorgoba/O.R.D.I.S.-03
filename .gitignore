@@ -1,0 +1,9 @@
+/target/
+
+/assets/models/*
+!/assets/models/.gitkeep
+
+/assets/samples/*
+!/assets/samples/.gitkeep
+
+/docs/promts/
